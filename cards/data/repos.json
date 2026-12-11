@@ -70,6 +70,23 @@
     }
   },
   {
+    "ad": "cachyDock",
+    "dil": "QML",
+    "diller": {
+      "QML": 229440,
+      "JavaScript": 15705,
+      "Shell": 5285
+    },
+    "yildiz": 0,
+    "olusturma": "2026-12-10T15:46:38Z",
+    "push": "2026-12-10T15:46:48Z",
+    "commit": 3,
+    "son": {
+      "sha": "92f5e62",
+      "tarih": "2026-12-10T15:46:11Z"
+    }
+  },
+  {
     "ad": "frieren-bot",
     "dil": "JavaScript",
     "diller": {
@@ -235,6 +252,19 @@
     "son": {
       "sha": "c582c30",
       "tarih": "2025-11-03T17:12:00Z"
+    }
+  },
+  {
+    "ad": "pitstop",
+    "dil": null,
+    "diller": {},
+    "yildiz": 1,
+    "olusturma": "2026-12-11T05:25:01Z",
+    "push": "2026-12-11T05:29:23Z",
+    "commit": 2,
+    "son": {
+      "sha": "5308f6a",
+      "tarih": "2026-12-11T05:27:26Z"
     }
   },
   {
