@@ -16,9 +16,9 @@ jobs:
   uret:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
@@ -42,5 +42,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: hourly refresh"
-          git pull --rebase -q
-          git push
+          for deneme in 1 2 3; do
+            if git pull --rebase -q && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            echo "::warning::Gönderim başarısız (deneme $deneme), 15 sn sonra tekrar denenecek"
+            sleep 15
+          done
+          exit 1
