@@ -105,6 +105,23 @@
     }
   },
   {
+    "ad": "gecit",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 80249,
+      "Kotlin": 37495,
+      "Shell": 1374
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-21T04:03:20Z",
+    "push": "2026-12-21T04:03:50Z",
+    "commit": 8,
+    "son": {
+      "sha": "1e01746",
+      "tarih": "2026-12-21T04:00:56Z"
+    }
+  },
+  {
     "ad": "ghostless",
     "dil": "HTML",
     "diller": {
