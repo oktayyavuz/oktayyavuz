@@ -108,17 +108,17 @@
     "ad": "gecit",
     "dil": "Rust",
     "diller": {
-      "Rust": 80249,
-      "Kotlin": 37495,
-      "Shell": 1374
+      "Rust": 83255,
+      "Kotlin": 39603,
+      "Shell": 1377
     },
     "yildiz": 1,
     "olusturma": "2026-12-21T04:03:20Z",
-    "push": "2026-12-21T04:03:50Z",
-    "commit": 8,
+    "push": "2026-12-21T14:05:18Z",
+    "commit": 7,
     "son": {
-      "sha": "1e01746",
-      "tarih": "2026-12-21T04:00:56Z"
+      "sha": "03de646",
+      "tarih": "2026-12-21T04:32:27Z"
     }
   },
   {
