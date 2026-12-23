@@ -326,22 +326,22 @@
     "ad": "RigelWebBrowser",
     "dil": "JavaScript",
     "diller": {
-      "JavaScript": 1028646,
-      "CSS": 394375,
+      "JavaScript": 1247313,
+      "CSS": 421586,
       "Shell": 77374,
       "PowerShell": 19132,
-      "HTML": 14958,
+      "HTML": 15035,
       "Python": 10282,
       "Inno Setup": 8723,
       "Batchfile": 2685
     },
     "yildiz": 1,
     "olusturma": "2026-10-21T17:14:49Z",
-    "push": "2026-12-22T21:16:36Z",
-    "commit": 49,
+    "push": "2026-12-23T01:34:51Z",
+    "commit": 51,
     "son": {
-      "sha": "c363521",
-      "tarih": "2026-12-22T21:16:04Z"
+      "sha": "5d46983",
+      "tarih": "2026-12-23T01:34:49Z"
     }
   },
   {
