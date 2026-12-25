@@ -486,17 +486,17 @@
     "dil": "Rust",
     "diller": {
       "Rust": 135898,
-      "QML": 108420,
-      "JavaScript": 18094,
+      "QML": 109371,
+      "JavaScript": 18777,
       "Shell": 8061
     },
     "yildiz": 1,
     "olusturma": "2026-12-24T22:51:48Z",
-    "push": "2026-12-24T23:03:02Z",
-    "commit": 5,
+    "push": "2026-12-25T09:08:13Z",
+    "commit": 6,
     "son": {
-      "sha": "8b7c423",
-      "tarih": "2026-12-24T23:02:28Z"
+      "sha": "f39eea5",
+      "tarih": "2026-12-25T09:08:11Z"
     }
   },
   {
