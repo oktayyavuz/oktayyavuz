@@ -87,6 +87,40 @@
     }
   },
   {
+    "ad": "curtain",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 270749,
+      "Slint": 71136,
+      "Shell": 6969
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-24T22:51:49Z",
+    "push": "2026-12-24T23:03:02Z",
+    "commit": 3,
+    "son": {
+      "sha": "5cb48d3",
+      "tarih": "2026-12-24T23:02:28Z"
+    }
+  },
+  {
+    "ad": "feather",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 420984,
+      "Slint": 111530,
+      "Shell": 16605
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-24T22:51:48Z",
+    "push": "2026-12-24T23:03:02Z",
+    "commit": 4,
+    "son": {
+      "sha": "591e340",
+      "tarih": "2026-12-24T23:02:28Z"
+    }
+  },
+  {
     "ad": "frieren-bot",
     "dil": "JavaScript",
     "diller": {
@@ -234,6 +268,24 @@
     }
   },
   {
+    "ad": "nudge",
+    "dil": "QML",
+    "diller": {
+      "QML": 174563,
+      "Rust": 75939,
+      "JavaScript": 31483,
+      "Shell": 9492
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-24T22:51:49Z",
+    "push": "2026-12-24T23:03:02Z",
+    "commit": 6,
+    "son": {
+      "sha": "656f5ac",
+      "tarih": "2026-12-24T23:02:28Z"
+    }
+  },
+  {
     "ad": "okulprojesleri",
     "dil": "C#",
     "diller": {
@@ -299,6 +351,23 @@
     "son": {
       "sha": "55589f7",
       "tarih": "2024-07-22T10:52:51Z"
+    }
+  },
+  {
+    "ad": "prologue",
+    "dil": "QML",
+    "diller": {
+      "QML": 40862,
+      "Shell": 16073,
+      "GLSL": 1257
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-24T22:51:49Z",
+    "push": "2026-12-24T23:03:02Z",
+    "commit": 5,
+    "son": {
+      "sha": "53300e2",
+      "tarih": "2026-12-24T23:02:28Z"
     }
   },
   {
@@ -379,6 +448,24 @@
     }
   },
   {
+    "ad": "stash",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 121170,
+      "QML": 70959,
+      "JavaScript": 9956,
+      "Shell": 5932
+    },
+    "yildiz": 0,
+    "olusturma": "2026-12-24T22:51:48Z",
+    "push": "2026-12-24T23:03:02Z",
+    "commit": 5,
+    "son": {
+      "sha": "71f0a8e",
+      "tarih": "2026-12-24T23:02:28Z"
+    }
+  },
+  {
     "ad": "V14-Abone-Guard",
     "dil": "JavaScript",
     "diller": {
@@ -392,6 +479,24 @@
     "son": {
       "sha": "2ecc2fa",
       "tarih": "2024-07-04T16:39:08Z"
+    }
+  },
+  {
+    "ad": "vantage",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 135898,
+      "QML": 108420,
+      "JavaScript": 18094,
+      "Shell": 8061
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-24T22:51:48Z",
+    "push": "2026-12-24T23:03:02Z",
+    "commit": 5,
+    "son": {
+      "sha": "8b7c423",
+      "tarih": "2026-12-24T23:02:28Z"
     }
   },
   {
