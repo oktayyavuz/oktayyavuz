@@ -35,20 +35,38 @@
     }
   },
   {
+    "ad": "beacon",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 139353,
+      "QML": 74720,
+      "Shell": 28810,
+      "C": 529
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-27T21:46:11Z",
+    "push": "2026-12-27T21:46:16Z",
+    "commit": 5,
+    "son": {
+      "sha": "1dac401",
+      "tarih": "2026-12-27T21:41:57Z"
+    }
+  },
+  {
     "ad": "bench",
     "dil": "Rust",
     "diller": {
-      "Rust": 33617,
+      "Rust": 33885,
       "QML": 18036,
       "Shell": 10311
     },
     "yildiz": 1,
     "olusturma": "2026-12-26T21:34:23Z",
-    "push": "2026-12-26T21:34:28Z",
-    "commit": 4,
+    "push": "2026-12-27T21:45:37Z",
+    "commit": 5,
     "son": {
-      "sha": "c35eb09",
-      "tarih": "2026-12-26T21:22:38Z"
+      "sha": "314ed00",
+      "tarih": "2026-12-27T21:41:57Z"
     }
   },
   {
@@ -137,6 +155,23 @@
     }
   },
   {
+    "ad": "depot",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 109058,
+      "QML": 60541,
+      "Shell": 22136
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-27T21:45:56Z",
+    "push": "2026-12-27T21:46:00Z",
+    "commit": 4,
+    "son": {
+      "sha": "5495b38",
+      "tarih": "2026-12-27T21:41:56Z"
+    }
+  },
+  {
     "ad": "epilogue",
     "dil": "QML",
     "diller": {
@@ -192,16 +227,16 @@
     "dil": "QML",
     "diller": {
       "QML": 33083,
-      "Rust": 15126,
+      "Rust": 15394,
       "Shell": 8348
     },
     "yildiz": 1,
     "olusturma": "2026-12-26T21:33:37Z",
-    "push": "2026-12-26T21:33:41Z",
-    "commit": 4,
+    "push": "2026-12-27T21:45:33Z",
+    "commit": 5,
     "son": {
-      "sha": "5bd1016",
-      "tarih": "2026-12-26T21:22:37Z"
+      "sha": "33239c5",
+      "tarih": "2026-12-27T21:41:57Z"
     }
   },
   {
@@ -341,17 +376,17 @@
     "ad": "lodger",
     "dil": "Rust",
     "diller": {
-      "Rust": 25105,
+      "Rust": 25373,
       "QML": 17060,
       "Shell": 15266
     },
     "yildiz": 1,
     "olusturma": "2026-12-26T21:33:56Z",
-    "push": "2026-12-26T21:34:02Z",
-    "commit": 4,
+    "push": "2026-12-27T21:45:39Z",
+    "commit": 5,
     "son": {
-      "sha": "2c29958",
-      "tarih": "2026-12-26T21:22:38Z"
+      "sha": "b4168ce",
+      "tarih": "2026-12-27T21:41:57Z"
     }
   },
   {
@@ -439,6 +474,42 @@
     "son": {
       "sha": "c582c30",
       "tarih": "2025-11-03T17:12:00Z"
+    }
+  },
+  {
+    "ad": "outpost",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 130361,
+      "QML": 48992,
+      "Shell": 16587,
+      "C++": 2794,
+      "C": 2491
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-27T21:46:03Z",
+    "push": "2026-12-27T21:46:08Z",
+    "commit": 4,
+    "son": {
+      "sha": "cf0a733",
+      "tarih": "2026-12-27T21:41:57Z"
+    }
+  },
+  {
+    "ad": "overdrive",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 74174,
+      "QML": 44509,
+      "Shell": 14025
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-27T21:45:48Z",
+    "push": "2026-12-27T21:45:52Z",
+    "commit": 4,
+    "son": {
+      "sha": "c90314c",
+      "tarih": "2026-12-27T21:41:56Z"
     }
   },
   {
@@ -575,7 +646,7 @@
     },
     "yildiz": 2,
     "olusturma": "2026-10-21T17:14:49Z",
-    "push": "2026-12-25T10:26:33Z",
+    "push": "2026-12-27T22:28:57Z",
     "commit": 56,
     "son": {
       "sha": "3dc101f",
@@ -637,17 +708,17 @@
     "ad": "snare",
     "dil": "QML",
     "diller": {
-      "QML": 30531,
-      "Rust": 23331,
+      "QML": 30729,
+      "Rust": 23879,
       "Shell": 12352
     },
     "yildiz": 1,
     "olusturma": "2026-12-26T21:33:06Z",
-    "push": "2026-12-26T21:33:10Z",
-    "commit": 4,
+    "push": "2026-12-27T21:45:32Z",
+    "commit": 5,
     "son": {
-      "sha": "fec6dcd",
-      "tarih": "2026-12-25T14:42:49Z"
+      "sha": "4e088c1",
+      "tarih": "2026-12-27T21:41:57Z"
     }
   },
   {
@@ -669,20 +740,57 @@
     }
   },
   {
+    "ad": "tether",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 184526,
+      "Kotlin": 170416,
+      "QML": 130776,
+      "Shell": 10585,
+      "Python": 6160,
+      "C++": 2116
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-27T21:46:19Z",
+    "push": "2026-12-27T21:46:23Z",
+    "commit": 7,
+    "son": {
+      "sha": "acb0aac",
+      "tarih": "2026-12-27T21:41:57Z"
+    }
+  },
+  {
     "ad": "timbre",
     "dil": "Rust",
     "diller": {
-      "Rust": 73708,
+      "Rust": 73976,
       "QML": 33275,
-      "Shell": 30144
+      "Shell": 30186
     },
     "yildiz": 1,
     "olusturma": "2026-12-26T21:34:43Z",
-    "push": "2026-12-26T21:34:48Z",
+    "push": "2026-12-27T21:45:35Z",
+    "commit": 5,
+    "son": {
+      "sha": "02bf585",
+      "tarih": "2026-12-27T21:41:57Z"
+    }
+  },
+  {
+    "ad": "trim",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 78112,
+      "QML": 73240,
+      "Shell": 10242
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-27T21:45:40Z",
+    "push": "2026-12-27T21:45:45Z",
     "commit": 4,
     "son": {
-      "sha": "ec344f1",
-      "tarih": "2026-12-26T21:22:38Z"
+      "sha": "3693eb9",
+      "tarih": "2026-12-27T21:41:56Z"
     }
   },
   {
