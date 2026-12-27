@@ -35,6 +35,23 @@
     }
   },
   {
+    "ad": "bench",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 33617,
+      "QML": 18036,
+      "Shell": 10311
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:34:23Z",
+    "push": "2026-12-26T21:34:28Z",
+    "commit": 4,
+    "son": {
+      "sha": "c35eb09",
+      "tarih": "2026-12-26T21:22:38Z"
+    }
+  },
+  {
     "ad": "biolink",
     "dil": "HTML",
     "diller": {
@@ -87,20 +104,70 @@
     }
   },
   {
+    "ad": "clearbar",
+    "dil": "Shell",
+    "diller": {
+      "Shell": 1816,
+      "QML": 1652
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:23:51Z",
+    "push": "2026-12-26T21:23:55Z",
+    "commit": 1,
+    "son": {
+      "sha": "915c123",
+      "tarih": "2026-12-26T21:22:38Z"
+    }
+  },
+  {
     "ad": "curtain",
     "dil": "Rust",
     "diller": {
       "Rust": 270749,
       "Slint": 71136,
-      "Shell": 6969
+      "Shell": 7115
     },
     "yildiz": 2,
     "olusturma": "2026-12-24T22:51:49Z",
-    "push": "2026-12-26T00:07:26Z",
+    "push": "2026-12-26T22:37:19Z",
+    "commit": 5,
+    "son": {
+      "sha": "1c0fd43",
+      "tarih": "2026-12-26T22:37:18Z"
+    }
+  },
+  {
+    "ad": "epilogue",
+    "dil": "QML",
+    "diller": {
+      "QML": 17444,
+      "Rust": 14604,
+      "Shell": 12657
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:32:56Z",
+    "push": "2026-12-26T21:33:01Z",
     "commit": 4,
     "son": {
-      "sha": "4ebfbb8",
+      "sha": "87cadc7",
       "tarih": "2026-12-25T14:42:49Z"
+    }
+  },
+  {
+    "ad": "fader",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 28817,
+      "QML": 15614,
+      "Shell": 10059
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:34:33Z",
+    "push": "2026-12-26T21:34:38Z",
+    "commit": 4,
+    "son": {
+      "sha": "2f5ac91",
+      "tarih": "2026-12-26T21:22:38Z"
     }
   },
   {
@@ -118,6 +185,23 @@
     "son": {
       "sha": "3627842",
       "tarih": "2026-12-25T14:42:49Z"
+    }
+  },
+  {
+    "ad": "frame",
+    "dil": "QML",
+    "diller": {
+      "QML": 33083,
+      "Rust": 15126,
+      "Shell": 8348
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:33:37Z",
+    "push": "2026-12-26T21:33:41Z",
+    "commit": 4,
+    "son": {
+      "sha": "5bd1016",
+      "tarih": "2026-12-26T21:22:37Z"
     }
   },
   {
@@ -237,6 +321,40 @@
     }
   },
   {
+    "ad": "lobby",
+    "dil": "QML",
+    "diller": {
+      "QML": 73104,
+      "Rust": 68715,
+      "Shell": 16671
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:32:46Z",
+    "push": "2026-12-26T21:32:51Z",
+    "commit": 7,
+    "son": {
+      "sha": "5c6855f",
+      "tarih": "2026-12-25T14:42:49Z"
+    }
+  },
+  {
+    "ad": "lodger",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 25105,
+      "QML": 17060,
+      "Shell": 15266
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:33:56Z",
+    "push": "2026-12-26T21:34:02Z",
+    "commit": 4,
+    "son": {
+      "sha": "2c29958",
+      "tarih": "2026-12-26T21:22:38Z"
+    }
+  },
+  {
     "ad": "naofumi",
     "dil": "JavaScript",
     "diller": {
@@ -324,6 +442,23 @@
     }
   },
   {
+    "ad": "peek",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 30074,
+      "QML": 21506,
+      "Shell": 10392
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:33:16Z",
+    "push": "2026-12-26T21:33:22Z",
+    "commit": 2,
+    "son": {
+      "sha": "df051c7",
+      "tarih": "2026-12-25T14:42:49Z"
+    }
+  },
+  {
     "ad": "pitstop",
     "dil": null,
     "diller": {},
@@ -368,6 +503,40 @@
     "son": {
       "sha": "0491af1",
       "tarih": "2026-12-25T14:42:49Z"
+    }
+  },
+  {
+    "ad": "reach",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 47803,
+      "QML": 28244,
+      "Shell": 13893
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:33:46Z",
+    "push": "2026-12-26T21:33:51Z",
+    "commit": 4,
+    "son": {
+      "sha": "645783a",
+      "tarih": "2026-12-26T21:22:37Z"
+    }
+  },
+  {
+    "ad": "refit",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 26807,
+      "QML": 15254,
+      "Shell": 10124
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:34:14Z",
+    "push": "2026-12-26T21:34:18Z",
+    "commit": 4,
+    "son": {
+      "sha": "f3716b6",
+      "tarih": "2026-12-26T21:22:38Z"
     }
   },
   {
@@ -448,6 +617,40 @@
     }
   },
   {
+    "ad": "shuffle",
+    "dil": "QML",
+    "diller": {
+      "QML": 12909,
+      "Shell": 7995,
+      "JavaScript": 3180
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:23:40Z",
+    "push": "2026-12-26T21:23:45Z",
+    "commit": 4,
+    "son": {
+      "sha": "fd081bf",
+      "tarih": "2026-12-25T14:42:49Z"
+    }
+  },
+  {
+    "ad": "snare",
+    "dil": "QML",
+    "diller": {
+      "QML": 30531,
+      "Rust": 23331,
+      "Shell": 12352
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:33:06Z",
+    "push": "2026-12-26T21:33:10Z",
+    "commit": 4,
+    "son": {
+      "sha": "fec6dcd",
+      "tarih": "2026-12-25T14:42:49Z"
+    }
+  },
+  {
     "ad": "stash",
     "dil": "Rust",
     "diller": {
@@ -456,13 +659,47 @@
       "JavaScript": 9956,
       "Shell": 5932
     },
-    "yildiz": 1,
+    "yildiz": 2,
     "olusturma": "2026-12-24T22:51:48Z",
     "push": "2026-12-26T00:07:29Z",
     "commit": 9,
     "son": {
       "sha": "d647349",
       "tarih": "2026-12-25T14:42:49Z"
+    }
+  },
+  {
+    "ad": "timbre",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 73708,
+      "QML": 33275,
+      "Shell": 30144
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:34:43Z",
+    "push": "2026-12-26T21:34:48Z",
+    "commit": 4,
+    "son": {
+      "sha": "ec344f1",
+      "tarih": "2026-12-26T21:22:38Z"
+    }
+  },
+  {
+    "ad": "utter",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 20652,
+      "Shell": 8518,
+      "QML": 5236
+    },
+    "yildiz": 1,
+    "olusturma": "2026-12-26T21:33:27Z",
+    "push": "2026-12-26T21:33:32Z",
+    "commit": 4,
+    "son": {
+      "sha": "33814ac",
+      "tarih": "2026-12-26T21:22:37Z"
     }
   },
   {
