@@ -862,6 +862,24 @@
     }
   },
   {
+    "ad": "vigil",
+    "dil": "Rust",
+    "diller": {
+      "Rust": 37210,
+      "Shell": 12107,
+      "PowerShell": 3314,
+      "Batchfile": 399
+    },
+    "yildiz": 0,
+    "olusturma": "2026-12-28T06:24:20Z",
+    "push": "2026-12-28T06:24:27Z",
+    "commit": 6,
+    "son": {
+      "sha": "3c3896c",
+      "tarih": "2026-12-28T06:24:19Z"
+    }
+  },
+  {
     "ad": "Weeb-Dev-Guard",
     "dil": "JavaScript",
     "diller": {
