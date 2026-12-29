@@ -705,6 +705,23 @@
     }
   },
   {
+    "ad": "sirtek-taslak",
+    "dil": "JavaScript",
+    "diller": {
+      "JavaScript": 47073,
+      "CSS": 35450,
+      "HTML": 5332
+    },
+    "yildiz": 0,
+    "olusturma": "2026-12-28T21:47:23Z",
+    "push": "2026-12-28T21:55:21Z",
+    "commit": 2,
+    "son": {
+      "sha": "cf21e21",
+      "tarih": "2026-12-28T21:55:20Z"
+    }
+  },
+  {
     "ad": "snare",
     "dil": "QML",
     "diller": {
@@ -870,7 +887,7 @@
       "PowerShell": 3314,
       "Batchfile": 399
     },
-    "yildiz": 0,
+    "yildiz": 1,
     "olusturma": "2026-12-28T06:24:20Z",
     "push": "2026-12-28T06:24:27Z",
     "commit": 6,
